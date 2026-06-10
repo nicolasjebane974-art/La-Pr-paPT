@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <meta charset="UTF-8">
+      <title>La prépa PT </title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="navbar">
+
+            <div class="icon">
+                <h2 class="logo">PrépaPT</h2>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li class="contact">
+                    <a href="#">Contact</a>
+                    <span class="mail">nicolas.jebane974@gmail.com</span>
+                    </li>
+                    <li><a href="#">Historique des personnages</a></li>
+                    <li><a href="TIPE.pdf" target="_blank">TIPE</a></li>
+                </ul>
+            </div>
+            <div class="content">
+                 <h1>Bienvenue à la <br><span>Prépa PT</span></h1>
+                 <p style="color: black; font-size: 18px; font-weight: bold;">
+                     Ancienne étudiante de la filière PT,<br>
+                     Je vous propose des cours, exercices<br>
+                     et des sujets de concours en mathématiques,<br>
+                     physique et sciences de l’ingénieur.
+                 </p>
+                 
+            </div>
+
+        </div>
+    </div>
+<div class="form">
+    <h2>Connectez-vous</h2>
+
+    <input type="email" id="gmail" placeholder="Entrez votre Gmail">
+
+    <button class="btnn" onclick="verifierMail()">
+        Accéder
+    </button>
+</div>
+
+<script>
+function verifierMail() {
+    let mail = document.getElementById("gmail").value;
+
+    if (mail.endsWith("@gmail.com")) {
+        window.location.href = "Cours.html";
+    } else {
+        alert("Veuillez entrer une adresse Gmail valide.");
+    }
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
+<html>
